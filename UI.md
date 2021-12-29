@@ -1,4 +1,3 @@
-# UI
 UI 使用 UI Toolkit 开发。使用类似 MVC 框架开发。
 UI分为 Page 和 View。
 
