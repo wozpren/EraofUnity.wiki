@@ -1,4 +1,4 @@
-UI 使用 UIGUI 开发。使用类似 MVC 框架开发。
+UI 使用 UGUI 开发。使用类似 MVC 框架开发。
 UI分为 Page 和 View。
 
 Page 规定了 UI 的基本样式，一个 Page 可以为多个 View 使用
